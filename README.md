@@ -1,4 +1,4 @@
-v\<h1 align="center">Pratosh Karthikeyan</h1>
+\<h1 align="center">Pratosh Karthikeyan</h1>
 
 <p align="center">
   Machine Learning Engineer · Computer Vision for Medical Imaging · LLM Systems<br/>
